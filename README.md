@@ -162,4 +162,5 @@ Each one was flagged for re-test rather than counted as a pass, so the reported 
 ## 🔗 More QA projects
 
 - [Bug Reporting – Jisr Mobile App](https://github.com/RehamHesham224/Bug-Reporting-Jisr-Mobile-App): exploratory testing of an HR mobile app on iOS, with 10 documented bugs
+- [Bug Reporting – Udemy Website](https://github.com/RehamHesham224/Udemy-Website-Bug-Report): Arabic (RTL) localization and network bugs in the Udemy video player
 - [SauceDemo Selenium Automation](https://github.com/RehamHesham224/saucedemo-selenium-automation): UI test automation with Selenium

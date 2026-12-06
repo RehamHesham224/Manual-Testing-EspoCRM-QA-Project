@@ -156,3 +156,10 @@ Each one was flagged for re-test rather than counted as a pass, so the reported 
 - [ ] Execute the 8 new cases (CRUD, search, boundary)
 - [ ] Reproduce the 3 observations and attach screenshots
 - [ ] Re-test the defects after fixes and run regression
+
+---
+
+## 🔗 More QA projects
+
+- [Bug Reporting – Jisr Mobile App](https://github.com/RehamHesham224/Bug-Reporting-Jisr-Mobile-App): exploratory testing of an HR mobile app on iOS, with 10 documented bugs
+- [SauceDemo Selenium Automation](https://github.com/RehamHesham224/saucedemo-selenium-automation): UI test automation with Selenium
